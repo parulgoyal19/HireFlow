@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0a09" />
+      <stop offset="50%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.8" />
+    </linearGradient>
+
+    <!-- Accent Gradient (for document details & highlights) -->
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+
+    <!-- Sparkle Gradient -->
+    <linearGradient id="sparkle-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <!-- Glow Radial Gradient -->
+    <radialGradient id="glow-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Blur Filter -->
+    <filter id="blur-effect" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="25" />
+    </filter>
+  </defs>
+
+  <!-- Background Card Squircle -->
+  <rect x="24" y="24" width="464" height="464" rx="120" fill="url(#bg-grad)" stroke="url(#border-grad)" stroke-width="8" />
+
+  <!-- Background Decorative subtle glow -->
+  <circle cx="256" cy="256" r="180" fill="url(#glow-grad)" filter="url(#blur-effect)" opacity="0.6" />
+
+  <!-- Tilted Document Card representing the Resume -->
+  <g transform="translate(256, 266) rotate(-6) translate(-256, -266)">
+    <!-- Main Card Body -->
+    <rect x="140" y="110" width="232" height="312" rx="24" fill="#09090b" fill-opacity="0.75" stroke="#27272a" stroke-width="4" />
+    
+    <!-- Header visual elements -->
+    <!-- Profile picture circle placeholder -->
+    <circle cx="180" cy="155" r="18" fill="url(#accent-grad)" fill-opacity="0.8" />
+    
+    <!-- Title / Name header pills -->
+    <rect x="212" y="144" width="100" height="10" rx="5" fill="#e4e4e7" />
+    <rect x="212" y="160" width="60" height="7" rx="3.5" fill="#a1a1aa" />
+
+    <!-- Divider Line -->
+    <line x1="162" y1="192" x2="350" y2="192" stroke="#27272a" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Resume Content Lines -->
+    <rect x="162" y="215" width="188" height="8" rx="4" fill="#71717a" opacity="0.6" />
+    <rect x="162" y="235" width="150" height="8" rx="4" fill="#71717a" opacity="0.6" />
+    
+    <!-- ATS Score Indicator Ring (ATS Optimization theme) -->
+    <!-- Background Circle -->
+    <circle cx="202" cy="325" r="32" fill="none" stroke="#27272a" stroke-width="6" />
+    <!-- Glowing Score Ring (85% score, dashed line) -->
+    <circle cx="202" cy="325" r="32" fill="none" stroke="url(#accent-grad)" stroke-width="6" stroke-dasharray="160 200" stroke-linecap="round" transform="rotate(-90 202 325)" />
+    <!-- Score text replacement shape / stats -->
+    <rect x="250" y="310" width="90" height="10" rx="5" fill="#e4e4e7" />
+    <rect x="250" y="330" width="60" height="8" rx="4" fill="url(#accent-grad)" />
+  </g>
+
+  <!-- Floating Sparkles (AI Optimization / Smart Resume theme) -->
+  <!-- Main Sparkle at top-right -->
+  <g transform="translate(330, 75)">
+    <!-- Sparkle outer glow -->
+    <circle cx="50" cy="50" r="50" fill="url(#glow-grad)" filter="url(#blur-effect)" opacity="0.7" />
+    <!-- Sparkle Shape -->
+    <path d="M 50 10 Q 50 50 90 50 Q 50 50 50 90 Q 50 50 10 50 Q 50 50 50 10 Z" fill="url(#sparkle-grad)" />
+  </g>
+
+  <!-- Small Sparkle at bottom-left -->
+  <g transform="translate(75, 345) scale(0.65)">
+    <!-- Sparkle Shape -->
+    <path d="M 50 10 Q 50 50 90 50 Q 50 50 50 90 Q 50 50 10 50 Q 50 50 50 10 Z" fill="url(#sparkle-grad)" opacity="0.9" />
+  </g>
+</svg>
